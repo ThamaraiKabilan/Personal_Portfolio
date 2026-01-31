@@ -1,38 +1,145 @@
-.App {
-  text-align: center;
+/* GLOBAL */
+
+body {
+  margin: 0;
+  background: #f3f3f3;
+  font-family: "Poppins", "Inter", "Segoe UI", Roboto, Arial, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+/* ================= HERO ================= */
+
+/* Left (light grey) */
+.hero-left {
+  background: #f3f3f3;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Right (black) */
+.hero-right {
+  background: #000;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Image card (reference style) */
+.hero-img-card {
+  background: #e5e7eb;
+  padding: 20px;
+  border-radius: 22px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  max-width: 360px;
+}
+
+.hero-img-card img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+
+/* ================= SECTIONS ================= */
+
+.section-light {
+  background: #f3f3f3;
+  padding: 100px 0;
+}
+
+.section-dark {
+  background: #000;
+  color: #fff;
+  padding: 100px 0;
+}
+
+/* ================= TITLES ================= */
+
+.boxed-title {
+  border: 2px solid #000;
+  display: inline-block;
+  padding: 10px 30px;
+  letter-spacing: 2px;
+}
+
+.boxed-title.light {
+  border-color: #fff;
+  color: #fff;
+}
+
+/* ================= CARDS ================= */
+
+.content-card {
+  max-width: 900px;
+  margin: auto;
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ================= SKILLS ================= */
+
+.skill-heading {
+  margin: 60px 0 30px;
+  letter-spacing: 2px;
+}
+
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.skill-item {
   display: flex;
   flex-direction: column;
   align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.skill-item:hover {
+  transform: translateY(-6px);
+}
+
+.skill-item svg {
+  font-size: 48px;
+}
+
+.skill-item span {
+  margin-top: 10px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background: #000;
+  color: #facc15;
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;      /* stack icons + text */
+  align-items: center;         /* CENTER horizontally */
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  text-align: center;
 }
 
-.App-link {
-  color: #61dafb;
+.footer-icons {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 12px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.footer-icons a {
+  color: #facc15;
+  font-size: 22px;
+  transition: transform 0.3s ease;
+}
+
+.footer-icons a:hover {
+  transform: translateY(-4px);
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #aaa;
 }
